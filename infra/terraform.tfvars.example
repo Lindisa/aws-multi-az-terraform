@@ -1,0 +1,11 @@
+account_id         = "000000000000"
+region             = "us-east-1"
+name               = "three-tier"
+availability_zones = ["us-east-1a", "us-east-1b"]
+vpc_cidr           = "10.40.0.0/16"
+certificate_arn    = "arn:aws:acm:us-east-1:000000000000:certificate/00000000-0000-0000-0000-000000000000"
+directory_domain   = "ad.example.com"
+web_ami_id         = "ami-00000000000000001"
+app_ami_id         = "ami-00000000000000002"
+sql_ami_id         = "ami-00000000000000003"
+# Supply TF_VAR_directory_password through a secret store.

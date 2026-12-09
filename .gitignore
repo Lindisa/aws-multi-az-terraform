@@ -1,0 +1,10 @@
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.auto.tfvars.json
+*.tfbackend
+*.tfvars.json
+crash*.log
+plan-review.txt
